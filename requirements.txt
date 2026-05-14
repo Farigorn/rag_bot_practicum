@@ -1,0 +1,7 @@
+beautifulsoup4
+fastapi
+httpx
+langchain-text-splitters
+qdrant-client
+sentence-transformers
+uvicorn
